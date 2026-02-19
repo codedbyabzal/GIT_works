@@ -1,1 +1,2 @@
 HELLO DEVOPS IT'S PHASE2 AND DATE:19-02-2026 LET'S SEE HOW MANY DAYS THE PAHSE-2 WILL GO
+ Now i understand how add a file and how to commit the snapshots.
